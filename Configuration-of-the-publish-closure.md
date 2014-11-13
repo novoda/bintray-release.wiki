@@ -17,4 +17,4 @@ The `publish` closure contains all these properties. The default values are empt
  * `bintrayUser`: The username to be used to upload.
  * `bintrayKey`: The bintray API key for the user account. Explanation of where to find this value can be found here https://bintray.com/docs/interacting/interacting_apikeys.html
  * `dryRun`: If set to `true` this will run everything but it won't upload the package to bintray. If `false` then it will upload normally.
- * `publications`: A list of publication names to use for the upload. The default value is `['maven']`, which is a publication that this plugin creates for you. **You can define your own publications**, more info [in the wiki page](https://github.com/novoda/android-bintray-release/wiki/Defining-a-custom-Publication)
+ * `publications`: A list of publication names to use for the upload. The default value is `['maven']`, which is a publication that this plugin creates for you. **You can define your own publications**, more info [in the wiki page](https://github.com/novoda/bintray-release/wiki/Defining-a-custom-Publication)
