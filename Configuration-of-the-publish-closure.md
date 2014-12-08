@@ -1,5 +1,7 @@
 # Configuration
 
+`$ ./gradlew clean build bintrayUpload -PbintrayUser=BINTRAY_USERNAME -PbintrayKey=BINTRAY_KEY -PdryRun=false`
+
 The `publish` closure contains all these properties. The default values are empty unless specified otherwise:
 
  * `repoType`: The repo type. Set to `'maven'` by default.
