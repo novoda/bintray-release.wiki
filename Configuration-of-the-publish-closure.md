@@ -17,6 +17,6 @@ The `publish` closure contains all these properties. The default values are empt
  * `repository`: The url of the vcs for this project. If the `website` contains `'github.com'` then this is set to `"${website}.git"` by default.
  * `autoPublish`: This boolean defines if the package will be published when uploaded. If this is `false`, the package will still be uploaded to bintray but you'll have to publish it manually. Default value is `true`.
  * `bintrayUser`: The username to be used to upload.
- * `bintrayKey`: The bintray API key for the user account. Explanation of where to find this value can be found here https://bintray.com/docs/interacting/interacting_apikeys.html
+ * `bintrayKey`: The bintray API key for the user account. Explanation of where to find this value can be found here https://bintray.com/docs/usermanual/interacting/interacting_apikeys.html
  * `dryRun`: If set to `true` this will run everything but it won't upload the package to bintray. If `false` then it will upload normally.
  * `publications`: A list of publication names to use for the upload. The default value is `['maven']`, which is a publication that this plugin creates for you. **You can define your own publications**, more info [in the wiki page](https://github.com/novoda/bintray-release/wiki/Defining-a-custom-Publication)
