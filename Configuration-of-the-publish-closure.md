@@ -4,8 +4,8 @@
 
 The `publish` closure contains all these properties. The default values are empty unless specified otherwise:
 
- * `repoType`: The repo type. Set to `'maven'` by default.
  * `userOrg`: Contains the organisation name to use for upload.
+ * `repoName`: The repository name. Set to `'maven'` by default.
  * `groupId`: The group id to use for the upload.
  * `artifactId`: The artifact id to use.
  * `version`: A string with the version to use. Can't end with `-SNAPSHOT` because bintray doesn't accept snapshots.
