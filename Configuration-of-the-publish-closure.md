@@ -1,6 +1,8 @@
 # Configuration
 
-`$ ./gradlew clean build bintrayUpload -PbintrayUser=BINTRAY_USERNAME -PbintrayKey=BINTRAY_KEY -PdryRun=false`
+```shell
+$ ./gradlew clean build bintrayUpload -PbintrayUser=BINTRAY_USERNAME -PbintrayKey=BINTRAY_KEY -PdryRun=false
+```
 
 The `publish` closure contains all these properties. The default values are empty unless specified otherwise:
 
