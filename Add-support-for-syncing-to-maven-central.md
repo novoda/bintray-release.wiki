@@ -28,7 +28,7 @@ ext {
     DEVELOPER_NAME = 'YOUR_NAME'
     DEVELOPER_EMAIL = 'YOUR_EMAIL_ADDRESS'
     
-    IS_UPLOADING = project.getGradle().startParameter.taskNames.any{it.contains('bintrayUpload')}}
+    IS_UPLOADING = project.getGradle().startParameter.taskNames.any{it.contains('bintrayUpload')}
 }
 ```
 Feel free to define those properties somewhere else. They tend to be pretty general in nature, you will probably already have a place where you define your properties. 
