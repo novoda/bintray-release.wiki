@@ -19,7 +19,7 @@ new version is present.
 
 ### Publish a Release
 
-[[images/create_tag.png]]
+[[images/example_tag.png]]
 
 **Tag version:** Follows the version added in the `bintray-release/build.gradle` file prefixed with a `v` 
 
