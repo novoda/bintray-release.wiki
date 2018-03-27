@@ -6,7 +6,7 @@ _**Note**: Only the 'base' of the artifact filename can set. The Android variant
 The bintray-release plugin supports this behavior since version `0.8.1`.
 
 ## Example
-You can configure a different archive base name by setting the `archivesBaseName` property in your `build.gradle`. In the following sample code the project's `versionName` is added to the default `archivesBaseName`. This will result in an artifact name of `myapp-1.0.0-release.aar` instead of `myapp-release.aar`.
+You can configure a different archive base name by setting the `archivesBaseName` property in your `build.gradle`. In the following sample code the project's `versionName` is added to the default `archivesBaseName`.
 
 ```groovy
 android {
@@ -21,3 +21,5 @@ android {
   }
 }
 ```
+
+This will result in an artifact name of `myapp-1.0.0-release.aar` instead of `myapp-release.aar`.
