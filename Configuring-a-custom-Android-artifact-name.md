@@ -22,4 +22,4 @@ android {
 }
 ```
 
-This will result in an artifact name of `myapp-1.0.0-release.aar` instead of `myapp-release.aar`.
+This will result in an artifact name of `myapp-1.0.0-release.aar` instead of the default `myapp-release.aar`.
