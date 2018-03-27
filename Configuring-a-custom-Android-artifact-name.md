@@ -1,6 +1,6 @@
 You can configure an Android project to use a different archive base name. Specifying a different archive base name will affect the resulting artifact filename. This is useful when you have specific requirements for the artifact filename e.g. include the version.
 
-_**Note**: Only the 'base' of the artifact filename can set. The Android variant will always be appended to the filename._
+> **Notes:** Only the 'base' of the artifact filename can set. The Android variant will always be appended to the filename._
 
 ## Support
 The bintray-release plugin supports this behavior since version `0.8.1`.
